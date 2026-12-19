@@ -87,4 +87,4 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 
 ## Author
 
-`<Your Name>`
+`Thirumurugan B`
